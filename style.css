@@ -1,0 +1,127 @@
+body {
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f5f7fa;
+}
+
+/* رأس الصفحة */
+header {
+    background: #4a90e2;
+    padding: 15px 20px;
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* جدول العرض */
+.table-container {
+    width: 90%;
+    margin: 30px auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th,
+td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background: #4a90e2;
+    color: white;
+}
+
+/* زر الإضافة */
+.add-btn {
+    display: inline-block;
+    padding: 10px 18px;
+    background: #27ae60;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    margin: 20px;
+    font-weight: bold;
+}
+
+/* صفحة الإضافة والتعديل */
+.form-container {
+    width: 45%;
+    /* ←← تصغير العرض */
+    margin: 40px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.form-container input,
+.form-container textarea,
+.form-container select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 12px;
+    border-radius: 6px;
+    border: 1px solid #aaa;
+}
+
+/* زر حفظ */
+.save-btn {
+    background: #4a90e2;
+    color: white;
+    padding: 12px;
+    width: 100%;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+}
+
+/* زر تعديل */
+.edit-btn {
+    background: #f39c12;
+    padding: 7px 12px;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+/* زر حذف */
+.delete-btn {
+    background: #e74c3c;
+    padding: 7px 12px;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+/* مودال الرسائل (Popup) */
+#messageModal {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 25px rgba(0, 0, 0, 0.3);
+    display: none;
+    text-align: center;
+    min-width: 300px;
+    z-index: 9999;
+    font-size: 18px;
+}
+
+.success {
+    border-left: 6px solid #27ae60;
+}
+
+.error {
+    border-left: 6px solid #e74c3c;
+}
